@@ -9,24 +9,35 @@ const experiences = [
   {
     company: 'TecDune Services LLP',
     subtitle: 'Subsidiary of DataGardener, UK',
-    role: 'Software Engineer Trainee',
-    period: 'Dec 2025 — Present',
+    role: 'Software Engineer',
+    period: 'Sep 2026 — Present',
     highlights: [
-      'Backend services & automation workflows with Node.js and Python',
-      'Redis + BullMQ for async job processing and queue management',
-      'AWS S3 integration for cloud storage',
-      'Elasticsearch for search, analytics, and query intelligence',
+      'Architect and maintain high-throughput backend services and automated data pipelines using Node.js and Python, processing daily background jobs via Redis workers',
+      'Optimize Elasticsearch indexing and query execution across large enterprise datasets, reducing search latency and preventing indexing bottlenecks',
+      'Lead root-cause analysis and production troubleshooting across API integrations and AWS services, improving system reliability and reducing recurring job failures',
     ],
     current: true,
   },
   {
+    company: 'TecDune Services LLP',
+    subtitle: 'Subsidiary of DataGardener, UK',
+    role: 'Software Engineer Trainee — Backend Development',
+    period: 'Dec 2025 — Aug 2026',
+    highlights: [
+      'Built and maintained RESTful APIs and asynchronous data-ingestion workflows for a data-intensive enterprise platform',
+      'Engineered automated retry mechanisms and dead-letter handling for search-indexing tasks, ensuring data consistency during peak ingestion windows',
+      'Streamlined Linux server administration, Git release workflows, and production deployments to reduce deployment turnaround time',
+    ],
+    current: false,
+  },
+  {
     company: 'Cetpa Infotech',
-    role: 'Java Full Stack Developer — Training',
+    role: 'Java Full Stack Developer — Training & Certification',
     period: 'May — Nov 2025',
     highlights: [
-      'Java, Spring Boot, Hibernate, React.js, REST APIs, MySQL',
-      'Full-stack MVC applications with OOP principles',
-      'RESTful API design and frontend-backend integration',
+      'Completed intensive training in Java, Spring Boot, Hibernate, REST APIs, and MySQL',
+      'Built full-stack MVC applications with relational database integration',
+      'Applied OOP principles and RESTful API design across frontend-backend workflows',
     ],
     current: false,
   },
@@ -51,7 +62,7 @@ const Experience = () => {
 
           <div className="space-y-8">
             {experiences.map((exp, index) => (
-              <ScrollReveal key={index} delay={index * 0.15}>
+              <ScrollReveal key={`${exp.company}-${exp.role}`} delay={index * 0.15}>
               <div className="relative md:pl-12">
                 <div className="absolute left-0 top-8 w-10 h-10 rounded-full bg-[#050505] border-2 border-accent/40 hidden md:flex items-center justify-center z-10">
                   <BuildingOffice2Icon className="h-4 w-4 text-accent" />

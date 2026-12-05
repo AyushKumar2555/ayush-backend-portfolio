@@ -20,17 +20,17 @@ const skillGroups = [
   {
     icon: CircleStackIcon,
     title: 'Data & Search',
-    items: ['MongoDB', 'MySQL', 'Elasticsearch', 'Kibana', 'Redis', 'BullMQ'],
+    items: ['Elasticsearch', 'Redis', 'MongoDB', 'MySQL', 'Kibana', 'BullMQ'],
   },
   {
     icon: CloudIcon,
-    title: 'Infrastructure',
-    items: ['AWS S3', 'Linux', 'Server Deployment', 'Docker', 'Queue Processing'],
+    title: 'Cloud & DevOps',
+    items: ['AWS EC2', 'AWS S3', 'Linux', 'Nginx', 'Async Job Queues', 'Git'],
   },
   {
     icon: WrenchScrewdriverIcon,
-    title: 'Languages & Tools',
-    items: ['JavaScript', 'Python', 'Java', 'Git', 'Postman', 'VS Code', 'IntelliJ'],
+    title: 'Languages & AI',
+    items: ['JavaScript', 'Python', 'Java', 'SQL', 'Multi-LLM Integration', 'Postman'],
   },
 ];
 
@@ -45,7 +45,7 @@ const About = () => {
           label="about"
           title="Engineering"
           highlight="Backend Systems"
-          description="Designing scalable APIs, async job pipelines, and data processing workflows — from Elasticsearch intelligence to production microservices."
+          description="Building scalable, data-intensive services and distributed workflows — from Elasticsearch pipelines to LLM-powered automation."
         />
 
         <div className="grid lg:grid-cols-5 gap-8 mb-16">
@@ -54,22 +54,19 @@ const About = () => {
               <p className="font-mono text-accent text-xs mb-4">{'>'} cat summary.txt</p>
               <div className="space-y-4 text-zinc-400 leading-relaxed">
                 <p>
-                  Software Engineer with hands-on experience building scalable backend applications,
-                  RESTful APIs, and data processing systems. Currently at{' '}
-                  <span className="text-white">TecDune Services LLP</span> (DataGardener, UK),
-                  developing automation workflows with Node.js and Python.
+                  Backend Software Engineer with 1+ year of production experience building scalable,
+                  data-intensive services and distributed workflows in Node.js and Python. Currently at{' '}
+                  <span className="text-white">TecDune Services LLP</span> (DataGardener, UK).
                 </p>
                 <p>
-                  I work extensively with{' '}
-                  <span className="text-accent/90">Redis</span>,{' '}
-                  <span className="text-accent/90">BullMQ</span>,{' '}
-                  <span className="text-accent/90">AWS S3</span>, and{' '}
-                  <span className="text-accent/90">Elasticsearch</span> — building systems
-                  that handle real data at scale with clean architecture and async processing patterns.
+                  I optimize Elasticsearch indexing pipelines, manage asynchronous job queues with{' '}
+                  <span className="text-accent/90">Redis</span>, and deploy resilient microservices on{' '}
+                  <span className="text-accent/90">AWS</span> — debugging high-throughput APIs,
+                  reducing latency, and integrating LLM-powered automation into backend architectures.
                 </p>
                 <p>
-                  Previously trained as a Java Full Stack Developer at Cetpa Infotech, where I
-                  built MVC-based applications with Spring Boot, Hibernate, and React.
+                  Previously trained as a Java Full Stack Developer at Cetpa Infotech, building
+                  MVC applications with Spring Boot, Hibernate, and MySQL.
                 </p>
               </div>
             </div>

@@ -20,7 +20,7 @@ const Footer = () => {
               <span className="text-white">ayush.dev</span>
             </a>
             <p className="text-zinc-500 text-sm mt-2 max-w-sm">
-              Backend engineer · Node.js · Python · Microservices
+              Backend Software Engineer · Node.js · Python · AWS
             </p>
           </div>
 

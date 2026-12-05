@@ -1,19 +1,20 @@
 export const projects = [
   {
     id: 1,
-    title: 'ES Query Intelligence Platform',
-    subtitle: 'AI · Elasticsearch · Full Stack · DevOps',
+    title: 'Queryproof',
+    subtitle: 'Python · FastAPI · Node.js · Elasticsearch',
     description:
-      'Monorepo platform that converts natural language into Elasticsearch DSL queries via LLMs — with JWT auth, per-user query history, Express API gateway, FastAPI AI service, and production-ready Docker + Jenkins + AWS ECS deployment.',
+      'Multi-service natural-language-to-Elasticsearch engine for FDA drug-enforcement datasets that translates user prompts into optimized queries and flags slow query patterns.',
     technologies: [
-      'React',
-      'Vite',
-      'Express',
+      'Python',
       'FastAPI',
-      'MongoDB Atlas',
-      'Docker',
-      'Jenkins',
-      'AWS ECS',
+      'Node.js',
+      'Express.js',
+      'Elasticsearch',
+      'MongoDB',
+      'Gemini',
+      'OpenAI',
+      'Anthropic',
     ],
     githubUrl: 'https://github.com/AyushKumar2555/es-query-intelligence',
     accent: 'from-emerald-500/20 to-cyan-500/20',
@@ -22,60 +23,57 @@ export const projects = [
     icon: '🔍',
     caseStudy: {
       problem:
-        'Writing raw Elasticsearch DSL is slow, error-prone, and requires deep index schema knowledge — teams need a secure, multi-user way to generate and track queries.',
+        'Writing raw Elasticsearch DSL is slow, error-prone, and requires deep index schema knowledge — teams need a secure way to generate and track queries from natural language.',
       solution:
-        'Built a full-stack monorepo with React UI, Express API gateway, and FastAPI AI microservice. Supports mock/Gemini/OpenAI/Anthropic providers, JWT auth, MongoDB history, and CI/CD to AWS.',
+        'Built a multi-service engine with an Express.js API gateway connected to a FastAPI inference service orchestrating Gemini, OpenAI, and Anthropic APIs, persisting query logs and latency metrics in MongoDB.',
       architecture:
-        'apps/web (React + Vite :5173)\n  ↓ proxy /api\napps/api (Express :3000) — JWT auth, MongoDB Atlas history\n  ↓\napps/ai-service (FastAPI :8000) — LLM query analysis\n\ninfra: Docker · nginx · Jenkinsfile · Terraform (AWS ECS Fargate + ECR + ALB)',
+        'Express.js API Gateway\n  ↓\nFastAPI Inference Service — Gemini · OpenAI · Anthropic\n  ↓\nElasticsearch (query execution) · MongoDB (logs & latency metrics)',
       highlights: [
-        'Natural language → Elasticsearch DSL with multi-provider LLM support (Gemini, OpenAI, Anthropic, mock)',
-        'JWT auth — register, login, protected /analyze, /history, /stats routes',
-        'MongoDB Atlas for per-user query history and persistence',
-        'One-command local dev: npm start (AI :8000 · API :3000 · Web :5173)',
-        'Jenkins CI/CD — pytest, Docker builds, ECR push, ECS deploy on main',
-        'Terraform AWS ECS Fargate deployment with nginx reverse proxy',
+        'Natural language → optimized Elasticsearch queries for FDA drug-enforcement datasets',
+        'Multi-LLM orchestration across Gemini, OpenAI, and Anthropic',
+        'Express.js API gateway + FastAPI inference microservice',
+        'Query execution logs and latency metrics persisted in MongoDB',
+        'Slow-query pattern detection for safer search operations',
       ],
-      role: 'Full Stack · Backend · DevOps',
-      localRun: 'npm start → http://localhost:5173',
-      cicd: 'Jenkinsfile — Test → Build Web → Build Docker → Deploy ECS',
+      role: 'Full Stack · Backend · AI Integration',
     },
   },
   {
     id: 2,
-    title: 'Backend Data Processing Pipeline',
-    subtitle: 'Node.js · Python · Redis · BullMQ',
+    title: 'Job Listing Automation & Cloud Deployment',
+    subtitle: 'Node.js · React · AWS EC2 · Nginx',
     description:
-      'Production pipeline integrating Node.js APIs with Python scripts for large-scale data validation, transformation, and workflow automation. Redis powers caching, session management, and BullMQ async job queues.',
-    technologies: ['Node.js', 'Python', 'MongoDB', 'Redis', 'BullMQ', 'AWS S3'],
+      'Automated aggregation pipeline that scrapes, deduplicates, and filters job listings daily, delivering scheduled email digests — deployed on AWS EC2 with Nginx.',
+    technologies: ['Node.js', 'React', 'AWS EC2', 'Linux', 'Nginx', 'SSH'],
     githubUrl: null,
-    accent: 'from-amber-500/20 to-orange-500/20',
-    bar: 'from-amber-500 to-orange-500',
-    borderHover: 'hover:border-amber-500/40',
-    icon: '⚡',
+    accent: 'from-sky-500/20 to-blue-500/20',
+    bar: 'from-sky-500 to-blue-500',
+    borderHover: 'hover:border-sky-500/40',
+    icon: '📡',
     private: true,
     caseStudy: {
       problem:
-        'Large volumes of incoming data needed validation, transformation, and async processing at TecDune without blocking API responses.',
+        'Job search across multiple sources is noisy and repetitive — listings need aggregation, filtering, and scheduled delivery without constant manual checking.',
       solution:
-        'Designed a Node.js + Python pipeline with Redis caching and BullMQ job queues for reliable background processing.',
+        'Engineered a Node.js automation pipeline for scrape → dedupe → filter → email digest, then provisioned an AWS EC2 Linux server with Nginx for continuous hosting.',
       architecture:
-        'Node.js REST API → BullMQ Job Queue → Python Workers\nRedis (cache + sessions) · MongoDB (documents) · AWS S3 (file storage)',
+        'Job Sources → Node.js Aggregation Pipeline\n  → Dedup + Preference Filters → Scheduled Email Digest\n\nAWS EC2 (Ubuntu) · Nginx · SSH hardening · env management',
       highlights: [
-        'Async job processing with BullMQ workers',
-        'Python scripts for data validation and transformation',
-        'Redis caching layer for session and hot data',
-        'AWS S3 integration for cloud file storage',
+        'Scrapes, deduplicates, and filters job listings on a schedule',
+        'Configurable preference-based filtering and email digests',
+        'AWS EC2 Linux provisioning with Nginx reverse proxy',
+        'SSH hardening and environment-variable management for secure hosting',
       ],
-      role: 'Software Engineer Trainee @ TecDune Services',
+      role: 'Backend · Cloud Deployment',
     },
   },
   {
     id: 3,
-    title: 'VideoTube Platform',
-    subtitle: 'REST API · JWT · Cloudinary',
+    title: 'VideoTube Backend API',
+    subtitle: 'Node.js · Express · MongoDB · Cloudinary',
     description:
-      'Full-stack video platform with a REST API featuring JWT authentication, video uploads via Multer and Cloudinary, modular MVC architecture, and role-based access control.',
-    technologies: ['Node.js', 'Express.js', 'MongoDB', 'Cloudinary', 'JWT', 'React'],
+      'Modular MVC REST API featuring JWT authentication, role-based access control (RBAC), and chunked media uploads via Multer and Cloudinary.',
+    technologies: ['Node.js', 'Express.js', 'MongoDB', 'Cloudinary', 'JWT', 'Multer'],
     githubUrl: 'https://github.com/AyushKumar2555/videotube-frontend',
     accent: 'from-violet-500/20 to-purple-500/20',
     bar: 'from-violet-500 to-purple-500',
@@ -83,18 +81,18 @@ export const projects = [
     icon: '▶',
     caseStudy: {
       problem:
-        'Needed a YouTube-style platform with secure auth, video uploads, and clean separation between API and frontend.',
+        'Needed a YouTube-style backend with secure auth, media uploads, and clean MVC separation.',
       solution:
-        'Built a REST API with JWT auth, Cloudinary media pipeline, and RBAC — paired with a React frontend.',
+        'Designed a modular REST API with JWT auth, RBAC, and a Multer + Cloudinary media pipeline.',
       architecture:
-        'React (Vite) Frontend → Express REST API → MongoDB\nMulter → Cloudinary CDN · JWT middleware · MVC modules',
+        'Express REST API → MongoDB\nMulter → Cloudinary CDN · JWT middleware · MVC modules · RBAC',
       highlights: [
         'JWT authentication with role-based access control',
-        'Video upload pipeline via Multer + Cloudinary',
+        'Chunked media uploads via Multer and Cloudinary',
         'Modular MVC architecture on Express.js',
         'MongoDB for users, videos, and metadata',
       ],
-      role: 'Full Stack Developer',
+      role: 'Backend Developer',
     },
   },
 ];
@@ -102,6 +100,7 @@ export const projects = [
 export const RESUME_PATH = '/Ayush_Kumar_Resume.pdf';
 
 export const nowBuilding = [
+  { name: 'Queryproof', stack: 'FastAPI · Express · Elasticsearch · Multi-LLM', status: 'active' },
+  { name: 'Job Listing Automation', stack: 'Node.js · AWS EC2 · Nginx', status: 'active' },
   { name: 'Portfolio Contact API', stack: 'Node.js · Express · Nodemailer', status: 'in progress' },
-  { name: 'ES Query Intelligence', stack: 'Express · FastAPI · Jenkins · AWS ECS', status: 'active' },
 ];
