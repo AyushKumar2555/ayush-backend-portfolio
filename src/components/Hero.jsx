@@ -9,7 +9,8 @@ import MagneticButton from './MagneticButton';
 const HeroScene = lazy(() => import('./three/HeroScene'));
 
 const ROLES = ['Backend Engineer', 'Node.js Dev', 'API Builder'];
-const stackItems = ['Node.js', 'Python', 'Redis', 'Elasticsearch', 'AWS EC2', 'Nginx'];
+const stackItems = ['Node.js', 'Python', 'Redis', 'FastAPI', 'Prometheus', 'AWS EC2'];
+
 
 
 const Hero = () => {

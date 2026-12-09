@@ -1,12 +1,13 @@
 import { useState, useEffect } from 'react';
 
 const services = [
-  { id: 'node', name: 'Node.js', port: '3000', icon: '⬢' },
+  { id: 'gateway', name: 'API Gateway', port: '8080', icon: '🛡️' },
   { id: 'redis', name: 'Redis', port: '6379', icon: '◆' },
+  { id: 'fastapi', name: 'FastAPI', port: '8000', icon: '⚡' },
   { id: 'elastic', name: 'Elasticsearch', port: '9200', icon: '🔍' },
-  { id: 'mongo', name: 'MongoDB', port: '27017', icon: '🍃' },
-  { id: 'bullmq', name: 'BullMQ', port: 'queue', icon: '⚡' },
+  { id: 'prom', name: 'Prometheus', port: '9090', icon: '📊' },
 ];
+
 
 const SystemsStatus = () => {
   const [checks, setChecks] = useState(

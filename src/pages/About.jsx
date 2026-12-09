@@ -15,17 +15,25 @@ const skillGroups = [
   {
     icon: CpuChipIcon,
     title: 'Backend',
-    items: ['Node.js', 'Express.js', 'FastAPI', 'Spring Boot', 'REST APIs', 'JWT', 'Microservices'],
+    items: [
+      'Node.js',
+      'Express.js',
+      'FastAPI',
+      'REST APIs',
+      'JWT',
+      'API Gateway',
+      'Microservices',
+    ],
   },
   {
     icon: CircleStackIcon,
     title: 'Data & Search',
-    items: ['Elasticsearch', 'Redis', 'MongoDB', 'MySQL', 'Kibana', 'BullMQ'],
+    items: ['Elasticsearch', 'Redis', 'Lua Scripts', 'MongoDB', 'MySQL', 'BullMQ'],
   },
   {
     icon: CloudIcon,
     title: 'Cloud & DevOps',
-    items: ['AWS EC2', 'AWS S3', 'Linux', 'Nginx', 'Async Job Queues', 'Git'],
+    items: ['AWS EC2', 'AWS S3', 'Linux', 'Nginx', 'Docker', 'Prometheus'],
   },
   {
     icon: WrenchScrewdriverIcon,
@@ -33,6 +41,7 @@ const skillGroups = [
     items: ['JavaScript', 'Python', 'Java', 'SQL', 'Multi-LLM Integration', 'Postman'],
   },
 ];
+
 
 const About = () => {
   return (
@@ -45,7 +54,8 @@ const About = () => {
           label="about"
           title="Engineering"
           highlight="Backend Systems"
-          description="Building scalable, data-intensive services and distributed workflows — from Elasticsearch pipelines to LLM-powered automation."
+          description="Building scalable APIs, distributed rate limiting, async pipelines, and LLM-powered automation — from Redis Lua gateways to Elasticsearch intelligence."
+
         />
 
         <div className="grid lg:grid-cols-5 gap-8 mb-16">
